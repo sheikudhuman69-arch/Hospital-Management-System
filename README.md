@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040407
+# Name: Sheik udhuman M
+# Date: 29/11/2026
 
 
 # AIM:
@@ -43,6 +43,8 @@ Specifying the context and requirements of a system
 
 
 
+<img width="707" height="643" alt="Screenshot 2026-10-23 105838" src="https://github.com/user-attachments/assets/a4aa6dd9-8b29-4d64-899a-b0fe662a0019" />
+
 
 
 
@@ -62,6 +64,9 @@ Create detailed charts that…
 
 
 
+<img width="807" height="493" alt="image" src="https://github.com/user-attachments/assets/30c4f434-1c4e-4770-958c-347926330b83" />
+
+
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
@@ -69,6 +74,9 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+
+
+<img width="817" height="617" alt="image" src="https://github.com/user-attachments/assets/5af15881-d090-4a30-ae58-9a36231af4ff" />
 
 
 # PACKAGE DIAGRAM:
@@ -83,6 +91,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="873" height="686" alt="Screenshot 2026-11-03 143138" src="https://github.com/user-attachments/assets/49469709-0a3f-4e42-830c-90b15a305e80" />
 
 
 
@@ -100,6 +109,9 @@ Describe the steps performed in a UML use case.
 
 
 
+
+<img width="846" height="650" alt="image" src="https://github.com/user-attachments/assets/1bd3c769-c1d8-4451-9477-5b3d27d50c67" />
+<img width="841" height="312" alt="image" src="https://github.com/user-attachments/assets/e2d2e456-3014-4861-868a-90a98d430472" />
 
 
 # SEQUENCE DIAGRAM
@@ -120,6 +132,9 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+
+
+<img width="822" height="512" alt="image" src="https://github.com/user-attachments/assets/b56c421c-0c72-40e7-b277-4154cecc8894" />
 
 
 
